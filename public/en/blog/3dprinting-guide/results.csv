@@ -1,0 +1,9 @@
+Feature,Recommendation
+Wall thickness,Minimum 0.4 mm
+Overhangs,Max ~45° without support
+Bridges,Keep short use chamfers if needed
+Tolerances (moving parts),0.2mm(very tight fit); 0.25mm(good fit); >=0.3mm(loose fit)
+No floating parts,Every part must connect to the model
+Max Dimensions, 260 x 260 x 300 mm
+Files,Export as STL STP or other mesh files
+Material,PLA+ PETG ASA TPU

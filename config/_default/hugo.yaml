@@ -3,8 +3,8 @@
 # Hugo Documentation: https://gohugo.io/getting-started/configuration/#all-configuration-settings
 # This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
 
-title: Creator's Landing Page | Hugo Theme # Website name
-baseURL: 'https://example.com/' # Website URL
+title: SnoveLab # Website name
+baseURL: 'https://snovelab.com/' # Website URL
 
 ############################
 ## PAGE OPTIONS
@@ -39,7 +39,7 @@ cascade:
 ## LANGUAGE
 ############################
 
-defaultContentLanguage: en
+defaultContentLanguage: id
 hasCJKLanguage: false
 defaultContentLanguageInSubdir: false
 removePathAccents: true

@@ -5,17 +5,17 @@
 
 # Appearance
 appearance:
-  mode: light
-  color: indigo
+  mode: dark
+  color: blue
 
 # SEO
 marketing:
   seo:
-    site_type: Person
-    local_business_type: ''
-    org_name: ''
-    description: 'A highly-customizable Hugo landing page theme powered by Hugo Blox website builder.'
-    twitter: 'GetResearchDev'
+    site_type: LocalBusiness
+    local_business_type: 'Electrician'
+    org_name: 'SnoveLab'
+    description: 'Your Project Solutions from Automation, IoT System Design, Web Building, and 3D Printing.'
+    # twitter: 'GetResearchDev'
   analytics:
     google_analytics: ''
     baidu_tongji: ''
@@ -36,18 +36,18 @@ header:
     logo:
       text: ""
       # Logo filename in `assets/media/` folder
-      filename: "logo.svg"
-    button:
-      enable: true
-      text: "Get Started"
-      url: "https://hugoblox.com/templates/"
+      filename: "11.png"
+    # button:
+    #   enable: false
+    #   text: "Get Started"
+    #   url: "https://hugoblox.com/templates/"
     show_search: true
-    show_theme_chooser: true
+    show_theme_chooser: false
 
 # Site footer
 footer:
   copyright:
-    notice: '© {year} My Company'
+    notice: '© 2025 SnoveLab'
 
 # Localization
 locale:

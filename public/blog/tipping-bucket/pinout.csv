@@ -1,0 +1,4 @@
+Ombrometer,Microcontroller,Note  
+Kabel Merah (pin 1),VCC,4.5V - 24V. 3.3V dapat digunakan tetapi tidak direkomendasikan
+Kabel Kuning (pin 2),Data,Digital signal output (open collector). Pada contoh program gunakan pin digital 2
+Kabel Hitam (pin 3),GND,Ground connection 
