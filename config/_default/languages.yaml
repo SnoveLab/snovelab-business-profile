@@ -4,19 +4,11 @@
 
 # Default language
 en:
-  languageCode: en-us
+  locale: en-us
   # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
   contentDir: content/en
 
-# Uncomment the lines below to configure your website in a second language.
+# Indonesian
 id:
- languageCode: id-ID
- contentDir: content/id
-#  title: Chinese website title...
-#  params:
-#    description: Site description in Chinese...
-#  menu:
-#    main:
-#      - name: 传
-#        url: '#about'
-#        weight: 1
+  locale: id-ID
+  contentDir: content/id

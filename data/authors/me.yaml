@@ -1,0 +1,19 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Shafiyyah Novel
+  given: Shafiyyah
+  family: Novel
+role: Business Owner
+bio: Together realizing our projects
+affiliations:
+  - name: SnoveLab
+    url: https://www.snovelab.com
+links:
+  - icon: at-symbol
+    url: mailto:shafiyyahnovel@snovelab.com
+    label: E-mail Me
+  - icon: brands/whatsapp
+    url: https://wa.me/6285862026925
+    label: WhatsApp
