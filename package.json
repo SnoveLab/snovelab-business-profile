@@ -1,19 +1,26 @@
 {
-  "name": "hugo-blox-landing-page-starter",
-  "version": "1.0.0",
+  "name": "snovelab-business-profile",
   "private": true,
-  "packageManager": "pnpm@10.14.0",
-  "description": "Landing page starter template for Hugo Blox with Tailwind CSS v4",
+  "type": "module",
+  "version": "2.0.0",
+  "description": "Landing page publik SnoveLab (Vue 3 + Vuetify + Firebase)",
   "scripts": {
-    "dev": "hugo server --disableFastRender",
-    "build": "hugo --minify && pnpm run pagefind",
-    "pagefind": "pagefind --site public"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
-    "@tailwindcss/cli": "^4.1.12",
-    "@tailwindcss/typography": "^0.5.10",
-    "pagefind": "^1.4.0",
-    "preact": "^10.27.2",
-    "tailwindcss": "^4.1.12"
+    "@fontsource/inter": "^5.2.8",
+    "@mdi/font": "7.4.47",
+    "firebase": "^12.6.0",
+    "vue": "^3.5.21",
+    "vue-router": "^4.5.1",
+    "vuetify": "^3.10.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "sass-embedded": "^1.92.1",
+    "vite": "^7.1.5",
+    "vite-plugin-vuetify": "^2.1.2"
   }
 }

@@ -1,69 +1,16 @@
-# ============================================================================
-# Hugo Site .gitignore
-# ============================================================================
-
-# ============================================================================
-# Hugo Build Artifacts
-# ============================================================================
-
-# Generated site output
-public/
-
-# Hugo resources (processed assets)
-resources/
-
-# Hugo build lock
-.hugo_build.lock
-
-# Hugo stats
-hugo_stats.json
-
-# Auto-generated JS config
-**/assets/jsconfig.json
-
-# ============================================================================
-# Node.js & Package Managers
-# ============================================================================
-
-# Dependencies
 node_modules/
+dist/
+.DS_Store
+Thumbs.db
 
-# ============================================================================
-# Environment & Configuration
-# ============================================================================
-
-# Environment variables
-.env
+# Env lokal (berisi kunci Firebase asli)
 .env.local
 .env.*.local
 
-# ============================================================================
-# Generated Content
-# ============================================================================
-
-# Pagefind search index
-pagefind/
-static/pagefind/
-
-# ============================================================================
-# Operating System
-# ============================================================================
-
-# macOS
-.DS_Store
-.DS_Store?
-._*
-
-# Windows
-Thumbs.db
-Desktop.ini
-
-# Linux
-*~
-
-# ============================================================================
-# Logs & Temporary Files
-# ============================================================================
-
 *.log
-npm-debug.log*
+
+# Sisa build Hugo lama (boleh dihapus)
+public/
+resources/
+.hugo_build.lock
+assets/jsconfig.json
